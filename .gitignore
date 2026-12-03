@@ -3,3 +3,8 @@
 !assignment1/maplefreight_delivery_delay_dataset.csv
 **/.model_scorecard.json
 *.pem
+# MLflow local tracking output
+mlruns/
+mlartifacts/
+__pycache__/
+.pytest_cache/
