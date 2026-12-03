@@ -57,7 +57,6 @@ The run for the results below used the bucket `s3://aml3303-a3-ale-905228077/air
 | `.gitignore` | Excludes `.env`, the MLflow database and artifacts, and the CSV |
 | `screenshots/` | MLflow UI screenshots used below |
 | `AI_USE.md` | Record of how AI tools were used |
-| `EXPLAIN.md` | Study notes: likely questions about this work, with plain answers |
 
 ## Workflow
 
@@ -124,4 +123,4 @@ Registered model versions and alias:
 
 ## AI use
 
-See [AI_USE.md](AI_USE.md). The code and write-up were prepared with AI assistance and reviewed by the student.
+See [AI_USE.md](AI_USE.md). I directed and reviewed the work; the code and write-up were written with AI assistance.
