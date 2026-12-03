@@ -43,6 +43,10 @@ mlflow ui --backend-store-uri sqlite:///mlflow.db
 
 The run for the results below used the bucket `s3://aml3303-a3-ale-905228077/airbnb/raw_data/listings.csv` in `us-east-1`.
 
+![Raw dataset in S3](screenshots/0_s3_raw_data.png)
+
+*The raw CSV (`listings.csv`, 6.8 MB) in the bucket's `airbnb/raw_data/` folder, AWS S3 console.*
+
 ## Repository structure
 
 | Path | What it is |
