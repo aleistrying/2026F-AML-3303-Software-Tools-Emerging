@@ -1,0 +1,6 @@
+# MLflow local store and model artifacts (recreated by running the notebook)
+mlflow.db
+mlruns/
+mlartifacts/
+# secrets and local config
+.env
